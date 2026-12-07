@@ -6,7 +6,7 @@ ARG WHISPER_CTRANSLATE2_VERSION=0.5.9
 # renovate: datasource=pypi depName=nvidia-cublas-cu12 versioning=pep440
 ARG NVIDIA_CUBLAS_VERSION=12.9.3.13
 # renovate: datasource=pypi depName=nvidia-cudnn-cu12 versioning=pep440
-ARG NVIDIA_CUDNN_VERSION=9.28.1.4
+ARG NVIDIA_CUDNN_VERSION=9.29.0.40
 
 FROM python:3.14.10-slim AS base
 
